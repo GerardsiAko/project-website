@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="mainscript.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Quicksand:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Gerard ❤ Gwyneth</h1>
+        <p>Happy Monthsary! Every month with you becomes my new favorite memory.</p>
+        <button id="musicToggle">Play Music 🎵</button>
+        <audio id="bgMusic" src="partyanthem.mp3" loop></audio>
+    </header>
+    <div id="hearts"></div>
+    <section class="timeline-container" style="background: #ffffffcc; padding: 25px; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 92%; max-width: 950px; margin: 50px auto;">
+    <section class="timeline">
+        <div class="entry">
+            <h3>Month 1 - The Beginning</h3>
+            <p>This is where our story started — a simple moment that became the spark of something beautiful.</p>
+        </div>
+        <div class="entry">
+            <h3>Month 2 - Getting To Know</h3>
+            <p>We learned more about each other, laughed harder, and felt something growing.</p>
+        </div>
+        <div class="entry">
+            <h3>Month 3 - The Start</h3>
+            <p>We shared deeper talks, inside jokes, and dreams for the future.</p>
+        </div>
+    </section>
+    </section>  
+    <h2 class="notes-title">Secret Love Notes 💌</h2>
+    <section class="notes-container">
+        <div class="note-card" onclick="toggleNote(this)">
+            💖 Tap to Reveal
+            <p class="note-hidden">You're my favorite notification every day.</p>
+        </div>
+        <div class="note-card" onclick="toggleNote(this)">
+            💖 Tap to Reveal
+            <p class="note-hidden">Thank you for making my world softer and brighter.</p>
+        </div>
+        <div class="note-card" onclick="toggleNote(this)">
+            💖 Tap to Reveal
+            <p class="note-hidden">Every moment with you feels like home.</p>
+        </div>
+    </section>
+</body>
+</html>
